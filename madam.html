@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="intro-overlay">
+        <div class="intro-text">For The Most Special Person In My Life...</div>
+    </div>
+
+    <div class="music-container">
+        <button id="music-toggle" class="music-btn">
+            <i class="fas fa-play"></i>
+        </button>
+        <audio id="bg-music" src="LYRICAL_Main_Agar_Kahoon_Om_Shanti_Om_Shahrukh_Khan_Deepika_Padu.mp3" loop></audio>
+    </div>
+
+    <canvas id="effect-canvas"></canvas>
+
+    <div id="animation-container"></div>
+
+    <main class="main-content">
+        <section class="hero-section">
+            <h1 class="glowing-heading">Happy Birthday My Love ❤️</h1>
+            
+            <div class="quote-container">
+                <p id="changing-quote">Every moment with you is magic.</p>
+            </div>
+
+            <div class="countdown-wrapper">
+                <div class="time-box"><span id="days">00</span><label>Days</label></div>
+                <div class="time-box"><span id="hours">00</span><label>Hours</label></div>
+                <div class="time-box"><span id="minutes">00</span><label>Minutes</label></div>
+                <div class="time-box"><span id="seconds">00</span><label>Seconds</label></div>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <h2 class="section-title">Our Magical Memories</h2>
+            <div class="gallery-grid">
+                <div class="gallery-card"><img src="IMG-20260519-WA0009.jpg" alt="Memory 1"><div class="card-caption">My favorite smile ✨</div></div>
+                <div class="gallery-card"><img src="IMG-20260519-WA0010.jpg" alt="Memory 2"><div class="card-caption">Every day with you is a blessing ❤️</div></div>
+                <div class="gallery-card"><img src="PXL_20260421_060123222.NIGHT.jpg" alt="Memory 3"><div class="card-caption">Under the starry skies 🌌</div></div>
+                <div class="gallery-card"><img src="PXL_20260421_061824661.NIGHT.jpg" alt="Memory 4"><div class="card-caption">Lost in your eyes Forever 💖</div></div>
+            </div>
+        </section>
+
+        <section class="letter-section">
+            <div class="letter-box">
+                <h2 class="letter-title">To My Madam... 💌</h2>
+                <div id="typewriter-text" class="letter-content"></div>
+            </div>
+        </section>
+
+        <section class="surprise-section">
+            <button id="surprise-btn" class="heartbeat">Click for Surprise 🎁</button>
+        </section>
+
+        <footer>
+            <p>Made with endless love ❤️ by Ayush</p>
+        </footer>
+    </main>
+
+    <div id="surprise-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-heart">❤️</div>
+            <h2>You Are My Everything</h2>
+            <p>I promise to stand by you, laugh with you during the good times, and hold you tight during the tough ones. Thank you for bringing so much color, warmth, and beautiful melody into my world. Happy Birthday! 🎉💖</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
