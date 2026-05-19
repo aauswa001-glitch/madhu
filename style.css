@@ -1,0 +1,420 @@
+/* Core Styling & Premium Color Scheme */
+:root {
+    --primary-glow: rgba(255, 42, 109, 0.8);
+    --gold-accent: #ffd700;
+    --purple-glow: #8a2be2;
+    --text-light: #ffffff;
+    --glass-bg: rgba(255, 255, 255, 0.08);
+    --glass-border: rgba(255, 255, 255, 0.15);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #0f051d 0%, #290b2f 50%, #05010c 100%);
+    color: var(--text-light);
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* Cinematic Intro Overlay Screen */
+#intro-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000000;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.intro-text {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem;
+    color: var(--gold-accent);
+    text-shadow: 0 0 15px var(--gold-accent);
+    text-align: center;
+    opacity: 0;
+    animation: fadeInOut 3.5s forwards;
+}
+
+@keyframes fadeInOut {
+    20% { opacity: 1; }
+    80% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+/* Elegant Music Button Interface */
+.music-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.music-btn {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(10px);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(255, 42, 109, 0.3);
+    transition: all 0.3s ease;
+}
+
+.music-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px var(--primary-glow);
+}
+
+/* Canvas & Animated Elements Overlays */
+#effect-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 1;
+}
+
+#animation-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* Main Content Layer Settings */
+.main-content {
+    position: relative;
+    z-index: 5;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Hero Section Layout & Headings */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 10px;
+}
+
+.glowing-heading {
+    font-family: 'Great Vibes', cursive;
+    font-size: 5rem;
+    color: #fff;
+    text-shadow: 0 0 10px #fff, 0 0 20px var(--primary-glow), 0 0 40px var(--purple-glow);
+    animation: heartbeat 2s infinite alternate;
+    margin-bottom: 20px;
+}
+
+@keyframes heartbeat {
+    0% { transform: scale(1); text-shadow: 0 0 10px #fff, 0 0 20px var(--primary-glow); }
+    100% { transform: scale(1.05); text-shadow: 0 0 15px #fff, 0 0 35px var(--primary-glow), 0 0 50px var(--purple-glow); }
+}
+
+/* Smooth Quote Transitions */
+.quote-container {
+    height: 40px;
+    margin-bottom: 40px;
+}
+
+#changing-quote {
+    font-size: 1.2rem;
+    font-style: italic;
+    opacity: 1;
+    transition: opacity 0.8s ease-in-out;
+    color: #e0b0ff;
+}
+
+/* Glassmorphism Countdown Block design */
+.countdown-wrapper {
+    display: flex;
+    gap: 20px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(12px);
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.time-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 80px;
+}
+
+.time-box span {
+    font-size: 3rem;
+    font-weight: 600;
+    color: var(--gold-accent);
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.time-box label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 5px;
+    color: #ccc;
+}
+
+/* Premium Image Grid Layout */
+.gallery-section {
+    padding: 100px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-family: 'Great Vibes', cursive;
+    font-size: 3.5rem;
+    margin-bottom: 50px;
+    color: #fff;
+    text-shadow: 0 0 10px var(--primary-glow);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 20px;
+}
+
+.gallery-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card-caption {
+    padding: 15px;
+    text-align: center;
+    font-size: 0.95rem;
+    background: rgba(15, 5, 29, 0.7);
+}
+
+.gallery-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 15px 35px var(--primary-glow);
+}
+
+.gallery-card:hover img {
+    transform: scale(1.08);
+}
+
+/* Love Letter Section Styling */
+.letter-section {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.letter-box {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 700px;
+    width: 100%;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+.letter-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    color: var(--gold-accent);
+    margin-bottom: 20px;
+}
+
+.letter-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #f0f0f0;
+    min-height: 150px;
+    border-left: 2px solid var(--primary-glow);
+    padding-left: 15px;
+}
+
+/* Interactive Surprise Trigger Button */
+.surprise-section {
+    text-align: center;
+    padding: 80px 0;
+}
+
+#surprise-btn {
+    background: linear-gradient(45deg, #ff2a6d, #9214ff);
+    color: #fff;
+    border: none;
+    padding: 18px 40px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 0 20px var(--primary-glow);
+    transition: all 0.3s ease;
+}
+
+#surprise-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 35px #ff2a6d, 0 0 15px #9214ff;
+}
+
+/* Background Photo Rain and Floating Hearts elements */
+.falling-photo {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid rgba(255,255,255,0.6);
+    opacity: 0.6;
+    pointer-events: none;
+    animation: fall linear infinite;
+}
+
+.floating-heart {
+    position: absolute;
+    color: rgba(255, 42, 109, 0.5);
+    pointer-events: none;
+    animation: floatUp linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-70px) rotate(0deg); opacity: 0; }
+    10% { opacity: 0.6; }
+    90% { opacity: 0.6; }
+    100% { transform: translateY(105vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(105vh) scale(0.5); opacity: 0; }
+    15% { opacity: 0.7; }
+    90% { opacity: 0.7; }
+    100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+}
+
+/* Modal Box Surprise Popup Styling */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(10px);
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-content {
+    background: linear-gradient(135deg, rgba(30, 10, 50, 0.95), rgba(15, 5, 25, 0.95));
+    border: 1px solid var(--primary-glow);
+    padding: 45px;
+    border-radius: 25px;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 0 50px rgba(255, 42, 109, 0.4);
+    transform: scale(0.7);
+    transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.modal-overlay.active .modal-content {
+    transform: scale(1);
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.close-modal:hover { color: #fff; }
+
+.modal-heart {
+    font-size: 4rem;
+    animation: heartbeat 1s infinite alternate;
+    margin-bottom: 15px;
+}
+
+.modal-content h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem;
+    color: var(--gold-accent);
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+
+/* Simple Responsive Typography Design for Smartphones */
+footer {
+    text-align: center;
+    padding: 40px 0;
+    font-size: 0.9rem;
+    color: #888;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    margin-top: 50px;
+}
+
+@media(max-width: 768px) {
+    .glowing-heading { font-size: 3.2rem; }
+    .countdown-wrapper { padding: 20px; gap: 10px; }
+    .time-box { min-width: 60px; }
+    .time-box span { font-size: 1.9rem; }
+    .section-title { font-size: 2.8rem; }
+}
